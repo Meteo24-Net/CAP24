@@ -51,7 +51,13 @@ The overlay itself works offline. The map background tiles need a network connec
 
 The open visual layer is owned by **MTÜ Green Media Foundation** (GMF), an Estonian non-profit (registry code 80661721).
 
-No open-source licence has been chosen yet. Until a `LICENSE` file is added, all rights are reserved by GMF.
+The code in this repository is released under the [MIT License](LICENSE). Anyone may use, copy, change and share it, including for broadcast and commercial use, as long as the copyright notice and licence text are kept.
+
+Documents GMF publishes for the open visual layer, such as the Media Guide template, are released under [Creative Commons Attribution 4.0 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+Third-party material keeps its own licence, listed below. The MIT License does not change it.
+
+The licence covers the code only. It does not grant permission to relay any alert: showing real alerts to viewers still needs the approval of the national alerting authority.
 
 CAP24 is delivered by a consortium, and this repository sits on the platform the consortium shares. That is why it is hosted under Meteo24-Net.
 
